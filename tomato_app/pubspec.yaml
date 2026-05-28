@@ -1,0 +1,41 @@
+name: tomato_disease_app
+description: Tomato Leaf Disease Diagnosis with Explainable AI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Image picking (camera + gallery)
+  image_picker: ^1.1.2
+
+  # HTTP requests to backend API
+  http: ^1.2.1
+
+  # Animations
+  animate_do: ^3.3.4
+
+  # UI extras
+  percent_indicator: ^4.2.3
+  gap: ^3.0.1
+  google_fonts: ^6.2.1
+
+  # Settings storage
+  shared_preferences: ^2.2.3
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

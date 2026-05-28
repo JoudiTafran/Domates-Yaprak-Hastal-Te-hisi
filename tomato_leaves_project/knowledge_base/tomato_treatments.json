@@ -1,0 +1,163 @@
+{
+  "Tomato_Bacterial_spot": {
+    "display_name": "Bacterial Spot",
+    "type": "disease",
+    "cause": "A bacterial disease caused by Xanthomonas species.",
+    "summary": "This disease causes small dark leaf spots, yellowing, and can also damage fruit.",
+    "recommended_action": [
+      "Use disease-free seeds or transplants.",
+      "Keep foliage as dry as possible and avoid overhead irrigation.",
+      "Water at the base of the plant using drip irrigation or a soaker hose.",
+      "Improve airflow by proper spacing and staking or caging plants.",
+      "Remove infected leaves or severely infected plants.",
+      "Sanitize tools and avoid handling plants when they are wet.",
+      "Rotate away from tomato and related crops.",
+      "Where disease pressure is recurrent, consider preventive copper-based products that are locally registered for tomato."
+    ],
+    "notes": [
+      "Copper resistance has been reported in bacterial spot populations.",
+      "Do not rely on chemical control alone.",
+      "Always follow local pesticide labels and extension guidance."
+    ],
+    "source_summary": [
+      "University of Minnesota Extension",
+      "University of Wisconsin Horticulture"
+    ]
+  },
+  "Tomato_Early_blight": {
+    "display_name": "Early Blight",
+    "type": "disease",
+    "cause": "A fungal disease mainly caused by Alternaria species.",
+    "summary": "It usually starts on older lower leaves and produces brown lesions with concentric rings.",
+    "recommended_action": [
+      "Rotate away from tomato and related solanaceous crops for at least two years.",
+      "Remove volunteer tomato plants and manage susceptible weeds.",
+      "Maintain balanced fertility and avoid plant stress.",
+      "Avoid prolonged leaf wetness and prefer drip irrigation.",
+      "Use resistant varieties when available.",
+      "Where the disease is expected or recurrent, use preventive fungicides according to local recommendations."
+    ],
+    "notes": [
+      "Fungicides are generally preventive rather than curative.",
+      "Local extension guidance should be used for product choice and spray intervals."
+    ],
+    "source_summary": [
+      "University of Minnesota Extension",
+      "Oklahoma State University Extension"
+    ]
+  },
+  "Tomato_Late_blight": {
+    "display_name": "Late Blight",
+    "type": "disease",
+    "cause": "A destructive oomycete disease caused by Phytophthora infestans.",
+    "summary": "This disease can spread rapidly and cause water-soaked leaf lesions, stem damage, and fruit rot.",
+    "recommended_action": [
+      "Plant resistant varieties when possible.",
+      "Keep leaves dry and avoid overhead irrigation.",
+      "Use drip irrigation or soaker hoses and water early in the day.",
+      "Stake or cage plants and maintain spacing for better airflow.",
+      "Scout frequently and remove infected plants, fruit, volunteers, and weeds.",
+      "Remove or destroy infected crop debris.",
+      "Use protective fungicides when recommended locally."
+    ],
+    "notes": [
+      "Once plants are infected, control options become limited.",
+      "This disease can progress quickly under favorable conditions."
+    ],
+    "source_summary": [
+      "University of Minnesota Extension",
+      "NC State Extension"
+    ]
+  },
+  "Tomato_Leaf_Mold": {
+    "display_name": "Leaf Mold",
+    "type": "disease",
+    "cause": "A fungal disease favored by high humidity, especially in protected cultivation.",
+    "summary": "Leaf mold often develops under humid greenhouse or tunnel conditions and can lead to severe leaf damage.",
+    "recommended_action": [
+      "Reduce humidity around plants.",
+      "Use drip irrigation and avoid wetting foliage.",
+      "Increase airflow by spacing, staking, pruning, and ventilation.",
+      "Sanitize stakes, ties, trellises, walls, and benches when relevant.",
+      "Remove crop residue at the end of the season.",
+      "Use preventive fungicides before infection when local guidance recommends them."
+    ],
+    "notes": [
+      "This disease is especially important in greenhouses and high tunnels.",
+      "Fungicide programs should rotate modes of action to reduce resistance risk."
+    ],
+    "source_summary": [
+      "University of Minnesota Extension"
+    ]
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "display_name": "Septoria Leaf Spot",
+    "type": "disease",
+    "cause": "A fungal disease caused by Septoria lycopersici.",
+    "summary": "This disease causes many small spots on leaves, often beginning on lower foliage and leading to defoliation.",
+    "recommended_action": [
+      "Rotate away from tomato for two or more years.",
+      "Remove infected plant debris and infected plants when possible.",
+      "Reduce the time that leaves stay wet.",
+      "Stake plants and improve spacing for airflow.",
+      "Use mulch to reduce soil splash onto leaves.",
+      "Avoid working among plants when foliage is wet.",
+      "Where disease pressure is recurrent, consider preventive fungicides such as locally registered copper- or chlorothalonil-based products."
+    ],
+    "notes": [
+      "Control is more effective when started early.",
+      "Preventive management is more reliable than trying to rescue heavily infected plants."
+    ],
+    "source_summary": [
+      "NC State Extension",
+      "University of Wisconsin Horticulture"
+    ]
+  },
+  "Tomato__Target_Spot": {
+    "display_name": "Target Spot",
+    "type": "disease",
+    "cause": "A fungal disease caused by Corynespora cassiicola.",
+    "summary": "This disease is favored by high humidity and long periods of leaf wetness and can damage leaves, stems, and fruit.",
+    "recommended_action": [
+      "Start with clean, healthy transplants.",
+      "Rotate with non-solanaceous crops.",
+      "Remove weeds, volunteers, and crop debris that may carry inoculum.",
+      "Reduce humidity and leaf wetness as much as possible.",
+      "Improve canopy airflow and avoid conditions that keep the inner canopy wet for long periods.",
+      "Use timely fungicides when recommended locally."
+    ],
+    "notes": [
+      "Target spot can be difficult to control when weather strongly favors disease development.",
+      "Management should combine cultural practices and fungicides rather than relying on one measure alone."
+    ],
+    "source_summary": [
+      "UF/IFAS Extension",
+      "Mississippi State University Extension"
+    ]
+  },
+  "Tomato_healthy": {
+    "display_name": "Healthy",
+    "type": "healthy",
+    "cause": "No disease detected.",
+    "summary": "The leaf appears healthy. Continue preventive care and regular monitoring.",
+    "recommended_action": [
+      "Maintain steady soil moisture and avoid large swings between dry and wet conditions.",
+      "Keep foliage dry when watering.",
+      "Provide adequate spacing for airflow.",
+      "Use staking, pruning, and mulching as needed.",
+      "Grow plants in full sun and well-drained soil.",
+      "Choose disease-resistant varieties when available.",
+      "Continue routine scouting for early symptoms."
+    ],
+    "notes": [
+      "Healthy plants are more resilient to disease pressure.",
+      "Preventive care is more effective than late intervention."
+    ],
+    "source_summary": [
+      "Iowa State University Extension",
+      "University of New Hampshire Extension",
+      "University of Maryland Extension",
+      "Illinois Extension"
+    ]
+  }
+}

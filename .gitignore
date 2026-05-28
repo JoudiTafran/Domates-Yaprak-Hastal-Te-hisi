@@ -1,0 +1,60 @@
+# ============================================================
+#  Root-level .gitignore for tomato_app_Project
+# ============================================================
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+.env
+.venv
+venv/
+env/
+pip-log.txt
+
+# ── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Flutter / Dart ───────────────────────────────────────────
+tomato_app/.dart_tool/
+tomato_app/build/
+tomato_app/.flutter-plugins
+tomato_app/.flutter-plugins-dependencies
+
+# ── Android ──────────────────────────────────────────────────
+tomato_app/android/.gradle/
+tomato_app/android/.kotlin/
+tomato_app/android/local.properties
+tomato_app/android/app/debug/
+tomato_app/android/app/profile/
+tomato_app/android/app/release/
+*.apk
+*.aab
+
+# ── iOS ──────────────────────────────────────────────────────
+tomato_app/ios/Pods/
+tomato_app/ios/.symlinks/
+tomato_app/ios/Flutter/Flutter.framework
+tomato_app/ios/Flutter/Flutter.podspec
+tomato_app/ios/Runner/GeneratedPluginRegistrant.*
+*.ipa
+
+# ── IDEs ─────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+desktop.ini
